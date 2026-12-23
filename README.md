@@ -5,6 +5,8 @@ I'm a computer systems engineering student interested in building projects to im
 ## Projects
 
 - 2D Bottle Flipping Simulator - Processing/Java
+- VisionMate (Group Project) - Python
+- Various C/C++ Projects - C/C++
 
 ## Skills
 
@@ -12,6 +14,7 @@ I'm a computer systems engineering student interested in building projects to im
 - Processing/Java
 - Python
 - C/C++
+- Data Structures and Algorithms
 
 ### Hardware/Digital Design
 - Digital Design Logic
