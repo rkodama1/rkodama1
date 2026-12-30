@@ -1,6 +1,6 @@
 # Hi, I'm Ryan 👋
 
-I'm a computer systems engineering student interested in building projects to improve my programming skills. This profile is mainly used to showcase different projects that I've made over the past few years.
+I'm a computer systems engineering student interested in building projects to improve my programming skills. This profile is primarily used to showcase different projects that I've made over the past few years.
 
 ## Projects
 
